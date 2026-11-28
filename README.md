@@ -1,7 +1,5 @@
 # AutoBrillo
 
-> Prueba de acceso: cambio mínimo realizado por Grok el 28/11/2026.
-
 Sistema académico de la UPE (Paraguay) para la gestión de un lavadero de autos. La solución usa una arquitectura por capas, nombres en español y el código que está publicado hoy en producción.
 
 ## Enlaces publicados
